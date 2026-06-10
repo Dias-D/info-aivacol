@@ -1,0 +1,32 @@
+[
+  {
+    "license_plate": "ABC1D23",
+    "chassis": "9BWZZZ377VT004251",
+    "renavam": "01234567890",
+    "year": 2022
+  },
+  {
+    "license_plate": "DEF2E34",
+    "chassis": "9BWZZZ377VT004252",
+    "renavam": "01234567891",
+    "year": 2021
+  },
+  {
+    "license_plate": "GHI3F45",
+    "chassis": "9BWZZZ377VT004253",
+    "renavam": "01234567892",
+    "year": 2023
+  },
+  {
+    "license_plate": "JKL4G56",
+    "chassis": "9BWZZZ377VT004254",
+    "renavam": "01234567893",
+    "year": 2020
+  },
+  {
+    "license_plate": "MNO5H67",
+    "chassis": "9BWZZZ377VT004255",
+    "renavam": "01234567894",
+    "year": 2019
+  }
+]
